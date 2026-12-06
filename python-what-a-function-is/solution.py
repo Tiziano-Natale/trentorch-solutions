@@ -28,7 +28,7 @@ def apply_twice(func, value:float) -> float:
     """
     return func(func(value))
     pass
-bool = is_even(4)
+result = is_even(4)
 
 frase = greet_formal("Tiziano","Dr")
 var = apply_twice(lambda x: x+3,4)
