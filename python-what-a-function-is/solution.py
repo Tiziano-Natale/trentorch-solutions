@@ -31,3 +31,4 @@ def apply_twice(func, value:float) -> float:
 bool = is_even(4)
 
 frase = greet_formal("Tiziano","Dr")
+var = apply_twice(lambda x: x+3,4)
