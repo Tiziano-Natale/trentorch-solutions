@@ -15,11 +15,12 @@ def greet_formal(name: str, title: str) -> str:
       "Good day, {title} {name}."
     Example: greet_formal("Smith", "Dr.") -> "Good day, Dr. Smith."
     """
+    return f"Good day, {title} {name}."
     return "Good day, " + title + " " + name + "."
     pass
 
 
-def apply_twice(func, value):
+def apply_twice(func, value:float) -> float:
     """
     Call `func` on `value`, then call `func` again on the result
     of that first call. Return the final result.
